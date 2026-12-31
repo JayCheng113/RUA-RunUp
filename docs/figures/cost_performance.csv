@@ -1,0 +1,18 @@
+model,success_pct,hardware,original_hours,scope,factor,a100_equivalent_hours,evaluation_protocol,score_source,budget_source,notes
+RunUp-4B,87.15,A100,10.694187727698331,checkpoint,1,10.694188,LIBERO 2000 greedy no thinking,https://huggingface.co/datasets/zcheng256/runup-4b-libero-eval-results/blob/9443c17a87922cbf25d8ce6c99e65bc3ba59a53c/results.jsonl,../../dataset/records/training.csv,Recorded optimizer updates only
+TurboRUA-SFT,72.25,A100,64,checkpoint,1,64.000000,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,https://arxiv.org/html/2612.21840v1,Eight A100s for eight hours of SFT
+Datum-4B-SFT,74.25,H100-equivalent,37.5,checkpoint,1/0.3155,118.858954,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,https://arxiv.org/html/2612.35146v1,Reported H100 equivalents including replay generation and SFT
+TurboRUA-RL,74.65,A100,344,checkpoint,1,344.000000,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,https://arxiv.org/html/2612.21840v1,64 SFT plus 280 RL
+Datum-4B-RL,80.6,H100-equivalent,130.1,checkpoint,1/0.3155,412.361331,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,https://arxiv.org/html/2612.35146v1,Replay and SFT plus 40 RL updates
+CaPtain-4B,73.6,H100,1410,checkpoint,1/0.3155,4469.096672,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,https://arxiv.org/html/2610.40799v1,About 120 SFT plus 1290 RL including restarts. Separately reported critic warm start excluded
+PEAR-Go-27B,76.5,B200,3072,run,2250/312,22153.846154,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,https://arxiv.org/html/2612.29072v1,Three stages. 768 + 768 + 1536
+PyRUA-Coder-1.0,89.8,H100-equivalent,12000,run,1/0.3155,38034.865293,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,https://arxiv.org/html/2612.17172v1,Approximate budget for distillation and RL across tasks
+SPAR-9B-RL-LIBERO-Fast,98.9,,,unavailable,,,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,,
+SmolRUA-VL-2B-SFT,89.55,,,unavailable,,,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,,
+SmolRUA-Omni-2B-SFT,84.75,,,unavailable,,,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,,
+PEAR-27B,74.4,,,unavailable,,,LIBERO paper aggregate,https://arxiv.org/html/2611.18562v1,,
+TinyAstral-4B,74.25,,,unavailable,,,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,,
+Fast-RUA-4B-SFT,69.1,,,unavailable,,,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,,
+PyRUA-Lean-Coder-4B,63.1,,,unavailable,,,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,,
+Neso-4B,24.0,,,unavailable,,,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,,
+Guava-4B,19.8,,,unavailable,,,LIBERO 2000 as submitted,https://github.com/Littleor/RUA-Leaderboards/tree/473c078c12e1fec6f0a99c3cdb3d72839aa1ab78,,

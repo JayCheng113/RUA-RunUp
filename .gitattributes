@@ -1,0 +1,10 @@
+* text=auto eol=lf
+# Keep upstream case lists, templates and backend files byte-exact.
+eval/configs/*.json -text
+third_party/** -text
+dataset/records/training.csv -text
+dataset/records/teacher.json -text
+dataset/records/sources.csv -text
+dataset/records/layout.json -text
+docs/figures/*.csv -text
+.github/assets/*.png binary

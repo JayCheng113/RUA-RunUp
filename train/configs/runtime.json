@@ -1,0 +1,113 @@
+{
+  "turborua_revision": "742b00148a5af9113363fac0a7cffbd7c36c4d7a",
+  "profiles": {
+    "data": {
+      "numpy": "1.26.4",
+      "Pillow": "10.3.0",
+      "tokenizers": "0.22.2",
+      "Jinja2": "3.1.4"
+    },
+    "cpu-audit": {
+      "torch": "2.10.0",
+      "transformers": "5.3.0",
+      "safetensors": "0.7.0",
+      "h5py": "3.11.0",
+      "pyarrow": "23.0.1"
+    },
+    "training": {
+      "torch": "2.11.0+cu130",
+      "flash-attn": "2.8.3",
+      "deepspeed": "0.20.2",
+      "triton": "3.6.0",
+      "transformers": "5.10.4",
+      "accelerate": "1.16.0",
+      "liger-kernel": "0.8.5",
+      "flash-linear-attention": "0.6.0",
+      "causal-conv1d": "1.7.0",
+      "numpy": "2.2.6",
+      "pyarrow": "25.0.1",
+      "datasets": "5.0.1",
+      "fsspec": "2026.6.0",
+      "torchvision": "0.26.0+cu130"
+    },
+    "upstream": {
+      "torch": "2.13.0+cu130",
+      "flash-attn": "2.8.3.post1",
+      "deepspeed": "0.20.0",
+      "triton": "3.7.1",
+      "transformers": "5.10.4",
+      "accelerate": "1.16.0",
+      "liger-kernel": "0.8.5",
+      "flash-linear-attention": "0.6.0",
+      "causal-conv1d": "1.7.0",
+      "numpy": "2.2.6",
+      "pyarrow": "25.0.1",
+      "datasets": "5.0.1",
+      "fsspec": "2026.6.0",
+      "torchvision": "0.28.0+cu130"
+    },
+    "inference": {
+      "torch": "2.13.0+cu130",
+      "transformers": "5.10.4",
+      "vllm": "0.28.0",
+      "ray": "2.58.0",
+      "numpy": "2.2.6",
+      "tokenizers": "0.22.2",
+      "Pillow": "12.3.0",
+      "safetensors": "0.8.0",
+      "triton": "3.8.0",
+      "omegaconf": "2.3.1",
+      "accelerate": "1.15.0",
+      "opencv-python-headless": "5.0.0.93"
+    },
+    "simulation": {
+      "libero": "0.1.0",
+      "robosuite": "1.4.0",
+      "mujoco": "3.2.3",
+      "bddl": "1.0.1",
+      "numpy": "1.26.4",
+      "Pillow": "12.3.0",
+      "pyopengl": "3.1.10",
+      "opencv-python": "4.11.0.86",
+      "gym": "0.26.2",
+      "cloudpickle": "3.1.2",
+      "numba": "0.68.0",
+      "scipy": "1.15.3",
+      "pyyaml": "6.0.3"
+    }
+  },
+  "training_install_pins": {
+    "fla-core": "0.6.0",
+    "huggingface-hub": "1.31.0",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.22.2"
+  },
+  "report_additional_packages": [
+    "numpy",
+    "Pillow",
+    "tokenizers",
+    "Jinja2",
+    "omegaconf",
+    "verl",
+    "packaging",
+    "ninja",
+    "torchvision",
+    "flashinfer-python",
+    "vllm",
+    "ray",
+    "safetensors",
+    "huggingface-hub",
+    "fla-core"
+  ],
+  "recorded_python": {
+    "inference": "3.12.15",
+    "simulation": "3.10.22",
+    "training": "3.12.15",
+    "upstream": "3.12.15"
+  },
+  "training_lock": "training-cu130.lock",
+  "recorded_cuda": {
+    "training": "13.0",
+    "upstream": "13.0"
+  }
+}

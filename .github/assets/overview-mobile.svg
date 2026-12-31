@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="510" viewBox="0 0 424 510" role="img" aria-labelledby="hero-title hero-desc">
+<title id="hero-title">RUA-RunUp — 10.69 A100 GPU-hours of training</title>
+<desc id="hero-desc">LIBERO success and training costs for 17 models. RunUp-4B reached 87.15% with 10.69 A100 GPU-hours. Eight models have comparable cost estimates and nine lack comparable cost estimates.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+    .paper { fill: #0d1117; }
+    .logo-plate { fill: #f1f6fa; }
+    .project { fill: #dfecff; }
+    .title { fill: #e6edf9; }
+    .model { fill: #88bdff; }
+    .detail { fill: #b2c7df; }
+  }
+.point text{paint-order:stroke fill;stroke:#fff;stroke-width:2.3;stroke-linejoin:round}text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.18px;fill:#1a2b42}
+.tick{fill:#506780}.num{fill:#3e5368}.blue{fill:#1a5597}.grid{stroke:#d4e0e9}.rule{stroke:#90a4ba}
+.slab{fill:#f1f6fa}.public{fill:#506780;stroke:#fff}.budget{fill:#fff;stroke:#193765}.frontier{stroke:#1a5597}.focus{fill:#1a5597;stroke:white}
+@media (prefers-color-scheme:dark){
+ .point text{stroke:#0d1117}text{fill:#e6edf9}.tick{fill:#a6b9ce}.num{fill:#c4d4e7}.blue{fill:#88bdff}.grid{stroke:#2c3c4d}.rule{stroke:#72879f}.slab{fill:#151f2b}
+ .public{fill:#a6b9ce;stroke:#0d1117}.budget{fill:#0d1117;stroke:#c3ddff}.frontier{stroke:#88bdff}.focus{fill:#88bdff;stroke:#0d1117}
+}
+</style>
+<rect class="paper" width="424" height="510" rx="5" fill="#fff"/>
+<g transform="translate(8 4) scale(0.61)"><rect class="logo-plate" x="0" y="1" width="62.10" height="51.00" rx="7" fill="#ffffff"/>
+<g transform="translate(6 7) scale(0.15)">
+<g fill="#084F94">
+    <path d="M0 260 107.5 0H250
+      C299 0 334 33 334 78
+      C334 125 298 162 250 162
+      H218.5L333 260H228.5L135.5 155.5
+      162.5 91Q164 87 168.5 88.5L235.5 109.5
+      242 121Q246 128.5 253 130L263 132.5
+      Q266 133.25 269 132L282.5 126.5
+      Q286 125 282.5 123.5L259.5 114.5
+      Q252.5 104.5 260 95
+      Q266 86.5 276 90.5L293.5 98.5
+      Q296.5 99.75 296 96.5L294 83.5
+      276 73Q271.5 70.25 266.5 71L254 72.5
+      165.5 33.5A30.5 30.5 0 0 0 125.5 75
+      L90.5 165H132L91.5 260Z"/>
+    <circle cx="153" cy="61" r="13.5"/>
+  </g>
+</g>
+<path class="project" fill="#084F94" transform="translate(74 36) scale(1 1)" d="M1.65 0V-19.64H9.35Q11.56 -19.64 13.15 -18.86Q14.73 -18.08 15.58 -16.65Q16.42 -15.21 16.42 -13.27Q16.42 -11.34 15.54 -9.93Q14.67 -8.53 13.04 -7.77Q11.42 -7.01 9.17 -7.01H3.93V-10.14H8.96Q10.13 -10.14 10.93 -10.52Q11.74 -10.89 12.15 -11.59Q12.57 -12.29 12.57 -13.27Q12.57 -14.26 12.15 -14.96Q11.73 -15.67 10.92 -16.05Q10.12 -16.43 8.94 -16.43H5.5V0ZM12.74 0 8.12 -8.89H12.24L16.95 0ZM26.58 0.3Q24.16 0.3 22.35 -0.6Q20.54 -1.51 19.54 -3.12Q18.54 -4.73 18.54 -6.84V-19.64H22.35V-7.15Q22.35 -5.97 22.87 -5.05Q23.4 -4.13 24.35 -3.61Q25.3 -3.08 26.59 -3.08Q27.88 -3.08 28.83 -3.61Q29.78 -4.13 30.3 -5.05Q30.82 -5.97 30.82 -7.15V-19.64H34.63V-6.84Q34.63 -4.72 33.63 -3.11Q32.63 -1.5 30.82 -0.6Q29.01 0.3 26.58 0.3ZM35.93 0 42.8 -19.64H47.75L54.68 0H50.41L47.18 -9.79Q46.63 -11.57 46.05 -13.58Q45.47 -15.59 44.78 -18.13H45.75Q45.06 -15.58 44.49 -13.57Q43.92 -11.55 43.36 -9.79L40.12 0ZM40.16 -4.52V-7.61H50.45V-4.52ZM64.92 -9.41V-6.39H56.03V-9.41ZM67.58 0V-19.64H75.28Q77.49 -19.64 79.08 -18.86Q80.66 -18.08 81.51 -16.65Q82.35 -15.21 82.35 -13.27Q82.35 -11.34 81.47 -9.93Q80.6 -8.53 78.97 -7.77Q77.35 -7.01 75.1 -7.01H69.86V-10.14H74.89Q76.05 -10.14 76.86 -10.52Q77.67 -10.89 78.08 -11.59Q78.5 -12.29 78.5 -13.27Q78.5 -14.26 78.08 -14.96Q77.66 -15.67 76.85 -16.05Q76.05 -16.43 74.87 -16.43H71.43V0ZM78.67 0 74.05 -8.89H78.17L82.88 0ZM89.36 0.25Q87.87 0.25 86.75 -0.4Q85.63 -1.05 85.01 -2.28Q84.39 -3.52 84.39 -5.27V-14.24H88.11V-5.91Q88.11 -4.48 88.82 -3.71Q89.53 -2.94 90.8 -2.94Q91.64 -2.94 92.29 -3.29Q92.94 -3.65 93.31 -4.36Q93.68 -5.08 93.68 -6.15V-14.24H97.4V0H93.8L93.78 -3.62H94.27Q93.63 -1.76 92.42 -0.76Q91.21 0.25 89.36 0.25ZM103.54 -8.09V0H99.82V-14.24H103.43L103.45 -10.62H102.95Q103.59 -12.48 104.8 -13.48Q106.01 -14.49 107.86 -14.49Q109.36 -14.49 110.48 -13.84Q111.6 -13.19 112.22 -11.96Q112.83 -10.73 112.83 -8.97V0H109.12V-8.33Q109.12 -9.76 108.41 -10.53Q107.7 -11.3 106.43 -11.3Q105.59 -11.3 104.94 -10.95Q104.28 -10.59 103.91 -9.88Q103.54 -9.17 103.54 -8.09ZM123.38 0.3Q120.95 0.3 119.14 -0.6Q117.33 -1.51 116.33 -3.12Q115.33 -4.73 115.33 -6.84V-19.64H119.14V-7.15Q119.14 -5.97 119.67 -5.05Q120.19 -4.13 121.14 -3.61Q122.09 -3.08 123.38 -3.08Q124.67 -3.08 125.62 -3.61Q126.57 -4.13 127.09 -5.05Q127.61 -5.97 127.61 -7.15V-19.64H131.42V-6.84Q131.42 -4.72 130.42 -3.11Q129.42 -1.5 127.62 -0.6Q125.81 0.3 123.38 0.3ZM133.92 5.51V-14.24H137.58V-12.12H137.69Q138.06 -12.78 138.63 -13.32Q139.21 -13.86 140.02 -14.17Q140.82 -14.49 141.87 -14.49Q143.61 -14.49 144.96 -13.6Q146.31 -12.7 147.09 -11.05Q147.87 -9.4 147.87 -7.12Q147.87 -4.84 147.11 -3.18Q146.34 -1.52 144.98 -0.62Q143.63 0.28 141.84 0.28Q140.81 0.28 140.02 -0.05Q139.22 -0.37 138.65 -0.93Q138.08 -1.49 137.72 -2.19H137.64V5.51ZM140.84 -2.76Q141.86 -2.76 142.58 -3.29Q143.31 -3.82 143.7 -4.8Q144.09 -5.78 144.09 -7.12Q144.09 -8.46 143.7 -9.44Q143.31 -10.41 142.59 -10.93Q141.86 -11.46 140.84 -11.46Q139.81 -11.46 139.06 -10.93Q138.31 -10.39 137.9 -9.42Q137.5 -8.44 137.5 -7.12Q137.5 -5.81 137.9 -4.83Q138.31 -3.85 139.06 -3.3Q139.82 -2.76 140.84 -2.76Z"/>
+</g><text x="415" y="26" font-size="12.9" font-weight="560" class="num" text-anchor="end">10.69 A100 GPU-hours of training</text><g transform="translate(9 53) scale(1.02)"><text x="8" y="20" font-size="15.5" font-weight="690" class="" text-anchor="start">LIBERO success vs. training cost</text>
+<text x="388" y="20" font-size="13" font-weight="640" class="blue" text-anchor="end">17 models</text>
+<g transform="translate(0 19)">
+<circle cx="13" cy="14" r="4.8" class="focus"/>
+<text x="22" y="18" font-size="11.8" font-weight="635" class="blue" text-anchor="start">RunUp-4B</text>
+<circle cx="98" cy="14" r="3.7" class="public"/>
+<text x="106" y="18" font-size="11.7" font-weight="520" class="tick" text-anchor="start">Checkpoint cost</text>
+<circle cx="210" cy="14" r="3.2" fill="none" class="budget" stroke-width="1.5"/>
+<text x="218" y="18" font-size="11.6" font-weight="520" class="tick" text-anchor="start">Run budget</text>
+<path d="M298 14H312" class="frontier" stroke-width="1.8"/>
+<text x="318" y="18" font-size="11.6" font-weight="520" class="tick" text-anchor="start">Pareto frontier</text>
+<path class="grid" stroke-width=".75" d="M36 206.0H388"/>
+<text x="29" y="210.0" font-size="11.1" font-weight="470" class="tick" text-anchor="end">65%</text>
+<path class="grid" stroke-width=".75" d="M36 179.17H388"/>
+<text x="29" y="183.17" font-size="11.1" font-weight="470" class="tick" text-anchor="end">70%</text>
+<path class="grid" stroke-width=".75" d="M36 152.33H388"/>
+<text x="29" y="156.33" font-size="11.1" font-weight="470" class="tick" text-anchor="end">75%</text>
+<path class="grid" stroke-width=".75" d="M36 125.5H388"/>
+<text x="29" y="129.5" font-size="11.1" font-weight="470" class="tick" text-anchor="end">80%</text>
+<path class="grid" stroke-width=".75" d="M36 98.67H388"/>
+<text x="29" y="102.67" font-size="11.1" font-weight="470" class="tick" text-anchor="end">85%</text>
+<path class="grid" stroke-width=".75" d="M36 71.83H388"/>
+<text x="29" y="75.83" font-size="11.1" font-weight="470" class="tick" text-anchor="end">90%</text>
+<path class="grid" stroke-width=".75" d="M36 45.0H388"/>
+<text x="29" y="49.0" font-size="11.1" font-weight="470" class="tick" text-anchor="end">95%</text>
+<path class="grid" stroke-width=".85" stroke-dasharray="3 3" d="M49.86 45V206"/>
+<text x="49.86" y="224" font-size="11.8" font-weight="500" class="tick" text-anchor="middle">10</text>
+<path class="grid" stroke-width=".85" stroke-dasharray="3 3" d="M139.36 45V206"/>
+<text x="139.36" y="224" font-size="11.8" font-weight="500" class="tick" text-anchor="middle">100</text>
+<path class="grid" stroke-width=".85" stroke-dasharray="3 3" d="M228.86 45V206"/>
+<text x="228.86" y="224" font-size="11.8" font-weight="500" class="tick" text-anchor="middle">1,000</text>
+<path class="grid" stroke-width=".85" stroke-dasharray="3 3" d="M318.36 45V206"/>
+<text x="318.36" y="224" font-size="11.8" font-weight="500" class="tick" text-anchor="middle">10,000</text>
+<text x="212" y="246" font-size="12" font-weight="600" class="num" text-anchor="middle">A100-equivalent GPU-hours  ·  log scale</text>
+<path d="M36 45V206H388" fill="none" class="rule" stroke-width=".75"/>
+<path d="M52.47 87.13H370.28V72.91H388V206H52.47Z" opacity=".035" class="blue"/>
+<path d="M52.47 87.13H370.28V72.91H388" fill="none" class="frontier" stroke-width="1.7"/>
+<g class="point" aria-label="RunUp-4B · 87.15% · 10.69 A100-equivalent GPU-hours" data-hours="10.694188" data-model="RunUp-4B" data-score="87.15"><title>RunUp-4B · 87.15% · 10.69 A100-equivalent GPU-hours</title>
+<path d="M52.47 87.13L66 72" class="frontier" stroke-width="1.05"/>
+<circle cx="52.47" cy="87.13" r="5" stroke-width="1.7" class="focus"/>
+<text x="69" y="55" font-size="14.8" font-weight="710" class="blue" text-anchor="start">RunUp-4B</text>
+<text x="69" y="71" font-size="12" font-weight="620" class="blue" text-anchor="start">10.69 h  ·  87.15%</text>
+</g>
+<g class="point" aria-label="TurboRUA-SFT · 72.25% · 64 A100-equivalent GPU-hours" data-hours="64.000000" data-model="TurboRUA-SFT" data-score="72.25"><title>TurboRUA-SFT · 72.25% · 64 A100-equivalent GPU-hours</title>
+<path d="M122.01 167.09L105 182" class="rule" stroke-width="1.05"/>
+<circle cx="122.01" cy="167.09" r="3.8" stroke-width="1.7" class="public"/>
+<text x="131" y="194" font-size="12.2" font-weight="620" class="" text-anchor="end">TurboRUA-SFT</text>
+</g>
+<g class="point" aria-label="Datum-4B-SFT · 74.25% · 118.86 A100-equivalent GPU-hours" data-hours="118.858954" data-model="Datum-4B-SFT" data-score="74.25"><title>Datum-4B-SFT · 74.25% · 118.86 A100-equivalent GPU-hours</title>
+<path d="M146.08 156.36L131 135" class="rule" stroke-width="1.05"/>
+<circle cx="146.08" cy="156.36" r="3.8" stroke-width="1.7" class="public"/>
+<text x="134" y="131" font-size="12.2" font-weight="620" class="" text-anchor="end">Datum-4B-SFT</text>
+</g>
+<g class="point" aria-label="TurboRUA-RL · 74.65% · 344 A100-equivalent GPU-hours" data-hours="344.000000" data-model="TurboRUA-RL" data-score="74.65"><title>TurboRUA-RL · 74.65% · 344 A100-equivalent GPU-hours</title>
+<path d="M187.38 154.21L190 168" class="rule" stroke-width="1.05"/>
+<circle cx="187.38" cy="154.21" r="3.8" stroke-width="1.7" class="public"/>
+<text x="162" y="179" font-size="12.2" font-weight="620" class="" text-anchor="start">TurboRUA-RL</text>
+</g>
+<g class="point" aria-label="Datum-4B-RL · 80.60% · 412.36 A100-equivalent GPU-hours" data-hours="412.361331" data-model="Datum-4B-RL" data-score="80.6"><title>Datum-4B-RL · 80.60% · 412.36 A100-equivalent GPU-hours</title>
+<path d="M194.43 122.28L201 116" class="rule" stroke-width="1.05"/>
+<circle cx="194.43" cy="122.28" r="3.8" stroke-width="1.7" class="public"/>
+<text x="205" y="115" font-size="12.2" font-weight="620" class="" text-anchor="start">Datum-4B-RL</text>
+</g>
+<g class="point" aria-label="CaPtain-4B · 73.60% · ≈4,469 A100-equivalent GPU-hours" data-hours="4469.096672" data-model="CaPtain-4B" data-score="73.6"><title>CaPtain-4B · 73.60% · ≈4,469 A100-equivalent GPU-hours</title>
+<path d="M287.05 159.85L294 186" class="rule" stroke-width="1.05"/>
+<circle cx="287.05" cy="159.85" r="3.8" stroke-width="1.7" class="public"/>
+<text x="294" y="199" font-size="12.2" font-weight="620" class="" text-anchor="middle">CaPtain-4B</text>
+</g>
+<g class="point" aria-label="PEAR-Go-27B · 76.50% · ≈22,154 A100-equivalent GPU-hours · published run budget" data-hours="22153.846154" data-model="PEAR-Go-27B" data-score="76.5"><title>PEAR-Go-27B · 76.50% · ≈22,154 A100-equivalent GPU-hours · published run budget</title>
+<path d="M349.27 144.28L339 141" class="rule" stroke-width="1.05"/>
+<circle cx="349.27" cy="144.28" r="3.8" stroke-width="1.7" class="budget"/>
+<text x="335" y="143" font-size="12.2" font-weight="620" class="" text-anchor="end">PEAR-Go-27B</text>
+</g>
+<g class="point" aria-label="PyRUA-Coder-1.0 · 89.80% · ≈38,000 A100-equivalent GPU-hours · published run budget" data-hours="38034.865293" data-model="PyRUA-Coder-1.0" data-score="89.8"><title>PyRUA-Coder-1.0 · 89.80% · ≈38,000 A100-equivalent GPU-hours · published run budget</title>
+<path d="M370.28 72.91L364 67" class="rule" stroke-width="1.05"/>
+<circle cx="370.28" cy="72.91" r="3.8" stroke-width="1.7" class="budget"/>
+<text x="359" y="65" font-size="12.2" font-weight="620" class="" text-anchor="end">PyRUA-Coder-1.0</text>
+</g>
+</g></g><g transform="translate(5 334) scale(1)"><rect class="slab" width="414" height="144" rx="6"/>
+<text x="11" y="19" font-size="12.6" font-weight="660" class="" text-anchor="start">No comparable cost</text>
+<text x="403" y="19" font-size="11.7" font-weight="510" class="tick" text-anchor="end">9 models</text>
+<path class="grid" d="M11 28H403"/>
+<g aria-label="SPAR-9B-RL-LIBERO-Fast · 98.90% · no comparable training budget" data-model="SPAR-9B-RL-LIBERO-Fast" data-score="98.9"><title>SPAR-9B-RL-LIBERO-Fast · 98.90% · no comparable training budget</title>
+<text textLength="130" lengthAdjust="spacingAndGlyphs" x="11" y="46" font-size="11.6" font-weight="510" class="" text-anchor="start">SPAR-9B-RL-LIBERO-Fast</text>
+<text x="196" y="46" font-size="11.6" font-weight="635" class="num" text-anchor="end">98.90%</text>
+</g>
+<g aria-label="SmolRUA-VL-2B-SFT · 89.55% · no comparable training budget" data-model="SmolRUA-VL-2B-SFT" data-score="89.55"><title>SmolRUA-VL-2B-SFT · 89.55% · no comparable training budget</title>
+<text x="11" y="68" font-size="11.6" font-weight="510" class="" text-anchor="start">SmolRUA-VL-2B-SFT</text>
+<text x="196" y="68" font-size="11.6" font-weight="635" class="num" text-anchor="end">89.55%</text>
+</g>
+<g aria-label="SmolRUA-Omni-2B-SFT · 84.75% · no comparable training budget" data-model="SmolRUA-Omni-2B-SFT" data-score="84.75"><title>SmolRUA-Omni-2B-SFT · 84.75% · no comparable training budget</title>
+<text x="11" y="90" font-size="11.6" font-weight="510" class="" text-anchor="start">SmolRUA-Omni-2B-SFT</text>
+<text x="196" y="90" font-size="11.6" font-weight="635" class="num" text-anchor="end">84.75%</text>
+</g>
+<g aria-label="PEAR-27B · 74.4% · no comparable training budget" data-model="PEAR-27B" data-score="74.4"><title>PEAR-27B · 74.4% · no comparable training budget</title>
+<text x="11" y="112" font-size="11.6" font-weight="510" class="" text-anchor="start">PEAR-27B</text>
+<text x="196" y="112" font-size="11.6" font-weight="635" class="num" text-anchor="end">74.40%</text>
+</g>
+<g aria-label="TinyAstral-4B · 74.25% · no comparable training budget" data-model="TinyAstral-4B" data-score="74.25"><title>TinyAstral-4B · 74.25% · no comparable training budget</title>
+<text x="11" y="134" font-size="11.6" font-weight="510" class="" text-anchor="start">TinyAstral-4B</text>
+<text x="196" y="134" font-size="11.6" font-weight="635" class="num" text-anchor="end">74.25%</text>
+</g>
+<g aria-label="Fast-RUA-4B-SFT · 69.10% · no comparable training budget" data-model="Fast-RUA-4B-SFT" data-score="69.1"><title>Fast-RUA-4B-SFT · 69.10% · no comparable training budget</title>
+<text x="218" y="46" font-size="11.6" font-weight="510" class="" text-anchor="start">Fast-RUA-4B-SFT</text>
+<text x="403" y="46" font-size="11.6" font-weight="635" class="num" text-anchor="end">69.10%</text>
+</g>
+<g aria-label="PyRUA-Lean-Coder-4B · 63.10% · no comparable training budget" data-model="PyRUA-Lean-Coder-4B" data-score="63.1"><title>PyRUA-Lean-Coder-4B · 63.10% · no comparable training budget</title>
+<text x="218" y="68" font-size="11.6" font-weight="510" class="" text-anchor="start">PyRUA-Lean-Coder-4B</text>
+<text x="403" y="68" font-size="11.6" font-weight="635" class="num" text-anchor="end">63.10%</text>
+</g>
+<g aria-label="Neso-4B · 24.00% · no comparable training budget" data-model="Neso-4B" data-score="24.0"><title>Neso-4B · 24.00% · no comparable training budget</title>
+<text x="218" y="90" font-size="11.6" font-weight="510" class="" text-anchor="start">Neso-4B</text>
+<text x="403" y="90" font-size="11.6" font-weight="635" class="num" text-anchor="end">24.00%</text>
+</g>
+<g aria-label="Guava-4B · 19.80% · no comparable training budget" data-model="Guava-4B" data-score="19.8"><title>Guava-4B · 19.80% · no comparable training budget</title>
+<text x="218" y="112" font-size="11.6" font-weight="510" class="" text-anchor="start">Guava-4B</text>
+<text x="403" y="112" font-size="11.6" font-weight="635" class="num" text-anchor="end">19.80%</text>
+</g></g>
+<text id="timing-note" x="212" y="500" class="tick" font-size="12" font-family="Arial, sans-serif" text-anchor="middle">RunUp: updates only. Converted costs are estimates.</text>
+</svg>

@@ -1,0 +1,71 @@
+# Environments and tools
+.venv/
+venv/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.cache/
+*.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+build/
+dist/
+
+# Local settings
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.token
+.netrc
+.huggingface/
+
+# Datasets, features, models and experiment output
+/data/
+/sample/
+/work/
+/*-work/
+/cache/
+/output/
+/outputs/
+/models/
+/results/
+/runs/
+/checkpoints/
+checkpoint-*/
+wandb/
+tensorboard/
+*.log
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.jsonl
+*.csv
+*.npz
+*.npy
+*.hdf5
+*.parquet
+*.tar
+*.gz
+*.zip
+*.mp4
+*.webm
+*.png
+*.jpg
+*.jpeg
+
+# Measured update logs for the released main policy.
+!/dataset/records/training.csv
+
+# Public source IDs and supervision fingerprints.
+!/dataset/records/sources.csv
+
+# Versioned figure data, generated assets and training provenance.
+!/.github/assets/*.png
+!/docs/figures/*.csv

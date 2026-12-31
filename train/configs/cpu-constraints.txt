@@ -1,0 +1,5 @@
+# Direct data-preparation dependencies tested with CPython 3.12.
+numpy==1.26.4
+Pillow==10.3.0
+tokenizers==0.22.2
+Jinja2==3.1.4

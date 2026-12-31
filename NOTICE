@@ -1,0 +1,21 @@
+RUA-RunUp
+
+This distribution includes portions of TurboRUA, the LIBERO evaluation panels
+and an inference configuration adapted from TurboRUA.
+Copyright contributors to the TurboRUA project
+https://github.com/Littleor/TurboRUA
+
+The original license and attribution notices accompany the reference sources in
+third_party/TurboRUA-LICENSE and third_party/TurboRUA-NOTICE. The bundled training
+configuration uses a fallback seed of 42. The RunUp-4B launcher overrides
+it with 20261204. RUA-RunUp supplies its own data
+processing, curriculum schedules, training integration, local evaluation
+launchers and analysis. The rollout configuration was reduced to inference
+settings with runtime paths supplied by the user.
+
+Third-party datasets, simulator assets and model weights are obtained
+separately and remain subject to their respective terms.
+
+The visual source manifest contains decisions collected with PEAR-27B
+(mit-han-lab/Qwen3.8-27B-PEAR) in LIBERO. See third_party/README.md for
+the teacher revision and dataset/README.md for the data fields.

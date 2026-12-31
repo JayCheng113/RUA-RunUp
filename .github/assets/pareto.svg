@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="555" viewBox="0 0 1280 555" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Training cost and LIBERO success across 17 models</title>
+<desc id="chart-desc">RunUp-4B reached 87.15% on LIBERO in 10.69 A100 GPU-hours. The left plot compares eight models with reported training costs on a logarithmic scale. The right panel shows nine models without comparable training budgets.</desc>
+<style>
+text {font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;fill:#506780;font-size:18px}
+.pf-key text { font-weight:500;font-size:19px }
+.pf-grid {stroke:#d4e0e9;stroke-width:1;fill:none}
+.pf-grid-x {stroke:#f1f6fa;stroke-dasharray:4 4}
+.pf-title {font-size:20px;font-weight:650;fill:#1a2b42}
+.pf-model,.pf-value {paint-order:stroke;stroke:white;stroke-width:2px;stroke-linejoin:round;fill:#1a2b42;font-weight:620;font-size:19px}
+.pf-value {font-weight:450;font-size:18px;fill:#3e5368}
+.pf-ours .pf-model {font-weight:700;font-size:22px;fill:#1a5597}
+.pf-ours .pf-value {font-weight:620;fill:#1a5597}
+.pf-mark circle {stroke:white;stroke-width:1.8;fill:#506780}
+.pf-ours circle {fill:#1a5597;stroke-width:2.2}
+.pf-run circle {stroke:#193765;fill:white;stroke-width:2.4}
+.pf-rule {stroke:#b0bbc6;fill:none;stroke-width:1.2}
+.pf-ours .pf-rule {stroke:#1a5597}
+.pf-missing circle {fill:#506780;stroke:#f1f6fa}
+.pf-missing text {stroke:none;font-size:18px}
+.pf-missing .pf-model {font-weight:550}
+.pf-missing .pf-value {font-weight:650}
+.pf-hint {fill:#1a5597;font-weight:620}
+</style>
+<rect width="1280" height="555" fill="#fff"/>
+<g class="pf-key" transform="translate(42,35)">
+<circle r="7" fill="#1a5597"/><text x="18" y="7">RunUp-4B</text>
+<circle cx="198" r="7" fill="#506780"/><text x="216" y="7">Published checkpoint cost</text>
+<circle cx="561" r="6.5" fill="white" stroke="#193765" stroke-width="2.5"/><text x="579" y="7">Published run budget</text>
+<path d="M858 0h34" stroke="#1a5597" stroke-width="3"/><text x="905" y="7">Pareto frontier</text>
+</g>
+<g transform="translate(20,59)">
+
+
+<g aria-hidden="true">
+<rect fill="#f1f6fa" height="431" rx="8" width="425" x="810" y="9"/>
+<text class="pf-title" text-anchor="start" x="52" y="27">LIBERO success (%)</text>
+<text class="pf-title" text-anchor="start" x="834" y="32">Cost unavailable</text>
+<text class="pf-tick" text-anchor="end" x="1220" y="32">9 models</text>
+<path class="pf-grid" d="M52 354.0H792"/>
+<text class="pf-tick" text-anchor="end" x="38" y="358.0">20</text>
+<path class="pf-grid" d="M52 316.0H792"/>
+<text class="pf-tick" text-anchor="end" x="38" y="320.0">30</text>
+<path class="pf-grid" d="M52 278.0H792"/>
+<text class="pf-tick" text-anchor="end" x="38" y="282.0">40</text>
+<path class="pf-grid" d="M52 240.0H792"/>
+<text class="pf-tick" text-anchor="end" x="38" y="244.0">50</text>
+<path class="pf-grid" d="M52 202.0H792"/>
+<text class="pf-tick" text-anchor="end" x="38" y="206.0">60</text>
+<path class="pf-grid" d="M52 164.0H792"/>
+<text class="pf-tick" text-anchor="end" x="38" y="168.0">70</text>
+<path class="pf-grid" d="M52 126.0H792"/>
+<text class="pf-tick" text-anchor="end" x="38" y="130.0">80</text>
+<path class="pf-grid" d="M52 88.0H792"/>
+<text class="pf-tick" text-anchor="end" x="38" y="92.0">90</text>
+<path class="pf-grid" d="M52 50.0H792"/>
+<text class="pf-tick" text-anchor="end" x="38" y="54.0">100</text>
+<path class="pf-grid pf-grid-x" d="M81.04 50V373"/>
+<text class="pf-tick" text-anchor="middle" x="81.04" y="395">10</text>
+<path class="pf-grid pf-grid-x" d="M170.486 50V373"/>
+<text class="pf-tick" text-anchor="middle" x="170.486" y="395">30</text>
+<path class="pf-grid pf-grid-x" d="M268.51 50V373"/>
+<text class="pf-tick" text-anchor="middle" x="268.51" y="395">100</text>
+<path class="pf-grid pf-grid-x" d="M357.956 50V373"/>
+<text class="pf-tick" text-anchor="middle" x="357.956" y="395">300</text>
+<path class="pf-grid pf-grid-x" d="M455.98 50V373"/>
+<text class="pf-tick" text-anchor="middle" x="455.98" y="395">1,000</text>
+<path class="pf-grid pf-grid-x" d="M545.426 50V373"/>
+<text class="pf-tick" text-anchor="middle" x="545.426" y="395">3,000</text>
+<path class="pf-grid pf-grid-x" d="M643.45 50V373"/>
+<text class="pf-tick" text-anchor="middle" x="643.45" y="395">10,000</text>
+<path class="pf-grid pf-grid-x" d="M732.896 50V373"/>
+<text class="pf-tick" text-anchor="middle" x="732.896" y="395">30,000</text>
+<path d="M52 50V373H792" fill="none" stroke="#b0bbc6" stroke-width="1.2"/>
+<text class="pf-title" text-anchor="middle" x="422" y="426">Training cost in A100-equivalent GPU-hours  ·  log scale</text>
+<text class="pf-hint" text-anchor="middle" x="1022" y="395">No comparable training budget</text>
+<text class="pf-tick" text-anchor="middle" x="1022" y="421">Only the vertical position encodes a score.</text>
+<path d="M86.504 98.83H752.217V88.76H792" fill="none" stroke="#1a5597" stroke-width="2.2"/>
+</g>
+<g class="pf-mark pf-ours" data-model="RunUp-4B" data-score="87.15" data-hours="10.694188">
+<title>RunUp-4B · 87.15% · 10.69 A100-equivalent GPU-hours</title>
+<path class="pf-rule" d="M86.504 98.83L110 76"/>
+<circle cx="86.504" cy="98.83" r="7"/>
+<text class="pf-model" text-anchor="start" x="117" y="63">RunUp-4B</text>
+<text class="pf-value" text-anchor="start" x="117" y="88">10.69 h  ·  87.15%</text>
+</g>
+<g class="pf-mark pf-public" data-model="TurboRUA-SFT" data-score="72.25" data-hours="64.000000">
+<title>TurboRUA-SFT · 72.25% · 64 A100-equivalent GPU-hours</title>
+<path class="pf-rule" d="M232.174 155.45L223 243"/>
+<circle cx="232.174" cy="155.45" r="5.4"/>
+<text class="pf-model" text-anchor="middle" x="214" y="260">TurboRUA-SFT</text>
+<text class="pf-value" text-anchor="middle" x="214" y="282">64 h  ·  72.25%</text>
+</g>
+<g class="pf-mark pf-public" data-model="Datum-4B-SFT" data-score="74.25" data-hours="118.858954">
+<title>Datum-4B-SFT · 74.25% · 118.86 A100-equivalent GPU-hours</title>
+<path class="pf-rule" d="M282.576 147.85L303 181"/>
+<circle cx="282.576" cy="147.85" r="5.4"/>
+<text class="pf-model" text-anchor="middle" x="303" y="198">Datum-4B-SFT</text>
+<text class="pf-value" text-anchor="middle" x="303" y="220">118.86 h  ·  74.25%</text>
+</g>
+<g class="pf-mark pf-public" data-model="TurboRUA-RL" data-score="74.65" data-hours="344.000000">
+<title>TurboRUA-RL · 74.65% · 344 A100-equivalent GPU-hours</title>
+<path class="pf-rule" d="M369.098 146.33L384 265"/>
+<circle cx="369.098" cy="146.33" r="5.4"/>
+<text class="pf-model" text-anchor="middle" x="389" y="283">TurboRUA-RL</text>
+<text class="pf-value" text-anchor="middle" x="389" y="305">344 h  ·  74.65%</text>
+</g>
+<g class="pf-mark pf-public" data-model="Datum-4B-RL" data-score="80.60" data-hours="412.361331">
+<title>Datum-4B-RL · 80.60% · 412.36 A100-equivalent GPU-hours</title>
+<path class="pf-rule" d="M383.856 123.72L400 127"/>
+<circle cx="383.856" cy="123.72" r="5.4"/>
+<text class="pf-model" text-anchor="start" x="406" y="132">Datum-4B-RL</text>
+<text class="pf-value" text-anchor="start" x="406" y="154">412.36 h  ·  80.60%</text>
+</g>
+<g class="pf-mark pf-public" data-model="CaPtain-4B" data-score="73.60" data-hours="4469.096672">
+<title>CaPtain-4B · 73.60% · ≈4,469 A100-equivalent GPU-hours</title>
+<path class="pf-rule" d="M577.877 150.32L560 223"/>
+<circle cx="577.877" cy="150.32" r="5.4"/>
+<text class="pf-model" text-anchor="middle" x="560" y="241">CaPtain-4B</text>
+<text class="pf-value" text-anchor="middle" x="560" y="263">≈4,469 h  ·  73.60%</text>
+</g>
+<g class="pf-mark pf-run" data-model="PEAR-Go-27B" data-score="76.50" data-hours="22153.846154">
+<title>PEAR-Go-27B · 76.50% · ≈22,154 A100-equivalent GPU-hours</title>
+<path class="pf-rule" d="M708.212 139.3L707 178"/>
+<circle cx="708.212" cy="139.3" r="5.4"/>
+<text class="pf-model" text-anchor="middle" x="698" y="195">PEAR-Go-27B</text>
+<text class="pf-value" text-anchor="middle" x="698" y="217">≈22,154 h  ·  76.50%</text>
+</g>
+<g class="pf-mark pf-run" data-model="PyRUA-Coder-1.0" data-score="89.80" data-hours="38034.865293">
+<title>PyRUA-Coder-1.0 · 89.80% · ≈38,035 A100-equivalent GPU-hours</title>
+<path class="pf-rule" d="M752.217 88.76L739 65"/>
+<circle cx="752.217" cy="88.76" r="5.4"/>
+<text class="pf-model" text-anchor="end" x="731" y="54">PyRUA-Coder-1.0</text>
+<text class="pf-value" text-anchor="end" x="731" y="76">≈38,035 h  ·  89.80%</text>
+</g>
+<g class="pf-mark pf-missing" data-model="SPAR-9B-RL-LIBERO-Fast" data-score="98.90">
+<title>SPAR-9B-RL-LIBERO-Fast · 98.90% · no comparable training budget</title>
+<path class="pf-rule" d="M836 54.18L862 54H871"/>
+<circle cx="836" cy="54.18" r="5.4"/>
+<text class="pf-model" text-anchor="start" x="878" y="59">SPAR-9B-RL-LIBERO-Fast</text>
+<text class="pf-value" text-anchor="end" x="1220" y="59">98.90%</text>
+</g>
+<g class="pf-mark pf-missing" data-model="SmolRUA-VL-2B-SFT" data-score="89.55">
+<title>SmolRUA-VL-2B-SFT · 89.55% · no comparable training budget</title>
+<path class="pf-rule" d="M836 89.71L862 85H871"/>
+<circle cx="836" cy="89.71" r="5.4"/>
+<text class="pf-model" text-anchor="start" x="878" y="90">SmolRUA-VL-2B-SFT</text>
+<text class="pf-value" text-anchor="end" x="1220" y="90">89.55%</text>
+</g>
+<g class="pf-mark pf-missing" data-model="SmolRUA-Omni-2B-SFT" data-score="84.75">
+<title>SmolRUA-Omni-2B-SFT · 84.75% · no comparable training budget</title>
+<path class="pf-rule" d="M836 107.95L862 114H871"/>
+<circle cx="836" cy="107.95" r="5.4"/>
+<text class="pf-model" text-anchor="start" x="878" y="119">SmolRUA-Omni-2B-SFT</text>
+<text class="pf-value" text-anchor="end" x="1220" y="119">84.75%</text>
+</g>
+<g class="pf-mark pf-missing" data-model="PEAR-27B" data-score="74.40">
+<title>PEAR-27B · 74.40% · no comparable training budget</title>
+<path class="pf-rule" d="M845 147.28L862 143H871"/>
+<circle cx="845" cy="147.28" r="5.4"/>
+<text class="pf-model" text-anchor="start" x="878" y="148">PEAR-27B</text>
+<text class="pf-value" text-anchor="end" x="1220" y="148">74.40%</text>
+</g>
+<g class="pf-mark pf-missing" data-model="TinyAstral-4B" data-score="74.25">
+<title>TinyAstral-4B · 74.25% · no comparable training budget</title>
+<path class="pf-rule" d="M827 147.85L862 172H871"/>
+<circle cx="827" cy="147.85" r="5.4"/>
+<text class="pf-model" text-anchor="start" x="878" y="177">TinyAstral-4B</text>
+<text class="pf-value" text-anchor="end" x="1220" y="177">74.25%</text>
+</g>
+<g class="pf-mark pf-missing" data-model="Fast-RUA-4B-SFT" data-score="69.10">
+<title>Fast-RUA-4B-SFT · 69.10% · no comparable training budget</title>
+<path class="pf-rule" d="M836 167.42L862 201H871"/>
+<circle cx="836" cy="167.42" r="5.4"/>
+<text class="pf-model" text-anchor="start" x="878" y="206">Fast-RUA-4B-SFT</text>
+<text class="pf-value" text-anchor="end" x="1220" y="206">69.10%</text>
+</g>
+<g class="pf-mark pf-missing" data-model="PyRUA-Lean-Coder-4B" data-score="63.10">
+<title>PyRUA-Lean-Coder-4B · 63.10% · no comparable training budget</title>
+<path class="pf-rule" d="M836 190.22L862 230H871"/>
+<circle cx="836" cy="190.22" r="5.4"/>
+<text class="pf-model" text-anchor="start" x="878" y="235">PyRUA-Lean-Coder-4B</text>
+<text class="pf-value" text-anchor="end" x="1220" y="235">63.10%</text>
+</g>
+<g class="pf-mark pf-missing" data-model="Neso-4B" data-score="24.00">
+<title>Neso-4B · 24.00% · no comparable training budget</title>
+<path class="pf-rule" d="M836 338.8L862 313H871"/>
+<circle cx="836" cy="338.8" r="5.4"/>
+<text class="pf-model" text-anchor="start" x="878" y="318">Neso-4B</text>
+<text class="pf-value" text-anchor="end" x="1220" y="318">24.00%</text>
+</g>
+<g class="pf-mark pf-missing" data-model="Guava-4B" data-score="19.80">
+<title>Guava-4B · 19.80% · no comparable training budget</title>
+<path class="pf-rule" d="M836 354.76L862 346H871"/>
+<circle cx="836" cy="354.76" r="5.4"/>
+<text class="pf-model" text-anchor="start" x="878" y="351">Guava-4B</text>
+<text class="pf-value" text-anchor="end" x="1220" y="351">19.80%</text>
+</g>
+</g>
+<text class="pf-tick" text-anchor="middle" x="640" y="539">RunUp-4B counts optimizer updates. Cross-GPU conversions estimate peak BF16 throughput. Protocols differ.</text>
+</svg>

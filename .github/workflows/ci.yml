@@ -1,0 +1,40 @@
+name: CPU checks
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install data and test dependencies
+        run: bash scripts/install.sh dev
+      - name: Check Python
+        run: ruff check train eval data_process dataset scripts tests docs/figures
+      - name: Verify reported costs and embedded scores
+        run: python3 docs/figures/plot_cost_performance.py --check
+      - name: Test and preview launchers
+        run: bash scripts/check.sh
+      - name: Exercise all three streams with the pinned Qwen tokenizer
+        if: matrix.python == '3.12'
+        env:
+          CUDA_VISIBLE_DEVICES: ""
+        run: |
+          set -euo pipefail
+          bash scripts/install.sh reference
+          tokenizer="$RUNNER_TEMP/tokenizer.json"
+          revision="$(python3 -c 'import json; print(json.load(open("train/configs/base_model.json"))["revision"])')"
+          [[ "$revision" =~ ^[a-f0-9]{40}$ ]]
+          curl --fail --show-error --silent --location --proto '=https' --proto-redir '=https' \
+            --retry 4 --connect-timeout 20 --max-time 240 \
+            "https://huggingface.co/Qwen/Qwen3.5-4B/resolve/$revision/tokenizer.json" \
+            --output "$tokenizer"
+          python3 -B -m train.verify --tokenizer "$tokenizer"
+          bash scripts/check.sh "$tokenizer"
